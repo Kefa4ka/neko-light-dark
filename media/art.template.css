@@ -1,0 +1,45 @@
+/* Neko art: start */
+.monaco-workbench[class*="themes-neko-light-json"] .part.editor .monaco-editor > .overflow-guard > .editor-scrollable::before {
+  content: "";
+  position: absolute;
+  inset: auto clamp(72px, 12%, 140px) 5% auto;
+  width: min(48%, 530px);
+  max-height: 88%;
+  aspect-ratio: 1536 / 1240;
+  pointer-events: none;
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+  background: url("{{LIGHT_ART}}") center top / 100% auto no-repeat;
+  mask-image: radial-gradient(ellipse at 50% 49%, #000 54%, #000e 67%, transparent 94%), linear-gradient(#000 0%, #000 62%, #0009 81%, transparent 100%);
+  mask-position: center top;
+  mask-size: 100% auto, 100% 100%;
+  mask-repeat: no-repeat;
+  mask-composite: intersect;
+}
+
+.monaco-workbench[class*="themes-neko-light-json"] .part.editor .monaco-editor > .overflow-guard > .editor-scrollable > .lines-content.monaco-editor-background {
+  background-color: transparent;
+}
+
+.monaco-workbench[class*="themes-neko-dark-json"] .part.editor .monaco-editor > .overflow-guard > .editor-scrollable::before {
+  content: "";
+  position: absolute;
+  inset: auto clamp(72px, 12%, 140px) 5% auto;
+  width: min(48%, 530px);
+  max-height: 88%;
+  aspect-ratio: 1536 / 1240;
+  pointer-events: none;
+  opacity: 0.55;
+  mix-blend-mode: normal;
+  background: url("{{DARK_ART}}") center top / 100% auto no-repeat;
+  mask-image: url("{{DARK_MASK}}"), linear-gradient(#000 0%, #000 62%, #0009 81%, transparent 100%);
+  mask-position: center top;
+  mask-size: 100% auto, 100% 100%;
+  mask-repeat: no-repeat;
+  mask-composite: intersect;
+}
+
+.monaco-workbench[class*="themes-neko-dark-json"] .part.editor .monaco-editor > .overflow-guard > .editor-scrollable > .lines-content.monaco-editor-background {
+  background-color: transparent;
+}
+/* Neko art: end */

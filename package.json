@@ -1,0 +1,36 @@
+{
+  "name": "neko-light-dark",
+  "displayName": "Neko Light / Dark",
+  "description": "Two themes. One cat. A soft light theme and a true-black dark theme with a blue accent and optional corner artwork.",
+  "version": "1.0.0",
+  "publisher": "Kefa4ka",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kefa4ka/neko-light-dark"
+  },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "neko", "anime", "light theme", "dark theme", "oled", "blue"],
+  "galleryBanner": { "color": "#161616", "theme": "dark" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "themes": [
+      { "label": "Neko Light", "uiTheme": "vs", "path": "./themes/neko-light.json" },
+      { "label": "Neko Dark", "uiTheme": "vs-dark", "path": "./themes/neko-dark.json" }
+    ],
+    "commands": [
+      { "command": "neko.applyLight", "category": "Neko", "title": "Apply Neko Light" },
+      { "command": "neko.applyDark", "category": "Neko", "title": "Apply Neko Dark" },
+      { "command": "neko.enableArt", "category": "Neko", "title": "Enable Artwork" },
+      { "command": "neko.disableArt", "category": "Neko", "title": "Disable Artwork" }
+    ]
+  }
+}

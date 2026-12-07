@@ -1,5 +1,5 @@
-/* Milk Blue editor art: start */
-.monaco-workbench.local-workbench-milk-blue-themes-milk-blue-json .part.editor .monaco-editor > .overflow-guard > .editor-scrollable::before {
+/* Neko Light editor art: start */
+.monaco-workbench.kinetix-neko-light-dark-themes-neko-light-json .part.editor .monaco-editor > .overflow-guard > .editor-scrollable::before {
   content: "";
   position: absolute;
   inset: auto clamp(72px, 12%, 140px) 5% auto;
@@ -17,7 +17,7 @@
   mask-composite: intersect;
 }
 
-.monaco-workbench.local-workbench-milk-blue-themes-milk-blue-json .part.editor .monaco-editor > .overflow-guard > .editor-scrollable > .lines-content.monaco-editor-background {
+.monaco-workbench.kinetix-neko-light-dark-themes-neko-light-json .part.editor .monaco-editor > .overflow-guard > .editor-scrollable > .lines-content.monaco-editor-background {
   background-color: transparent;
 }
-/* Milk Blue editor art: end */
+/* Neko Light editor art: end */
